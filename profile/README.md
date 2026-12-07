@@ -18,9 +18,9 @@ Building fake CRUD apps doesn't impress recruiters. On the other side, tradition
 
 **Forke is the playground where skill meets real-world rewards.**
 
-We connect early-career developers and students with startups and indie founders who need small, highly-scoped tasks done—like fixing a bug, building a landing page section, or wiring up an API. 
+We connect early-career developers and students with startups and indie founders who need small, highly-scoped tasks done, like fixing a bug, building a landing page section, or wiring up an API.
 
-It's **Fiverr × GitHub × an RPG video game** — built for developers who want to earn, not just learn.
+It's **Fiverr × GitHub × an RPG video game**: built for developers who want to earn, not just learn.
 
 ---
 
@@ -59,7 +59,7 @@ Need a quick feature built or a bug squashed, but don't want to hire a full-time
 
 ## 🍊 Meet Forky!
 
-**Forky** is Forke's official mascot—a mischievous, chibi orange creature who supports you throughout your entire developer journey! He reacts dynamically to what you do on the platform:
+**Forky** is Forke's official mascot, a mischievous, chibi orange creature who supports you throughout your entire developer journey! He reacts dynamically to what you do on the platform:
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/forke-org/.github/main/profile/public/forke-assets/forky-reactions/locked_in_forky.png" width="180" alt="Locked In Forky" /> &nbsp;&nbsp;&nbsp;&nbsp;
@@ -93,6 +93,6 @@ To run all Forke services on your local machine:
 ## 📄 License
 
 This repository is **source-available, not open-source**. The code is public for
-transparency and reference, but **all rights are reserved** — you may read and fork
+transparency and reference, but **all rights are reserved**: you may read and fork
 it on GitHub, but you may **not** use, deploy, copy, or commercialize it without
 prior written permission. See [LICENSE](./LICENSE) for the full terms.
